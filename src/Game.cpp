@@ -119,8 +119,8 @@ void Game::HandleInput() {
                     case SDLK_ESCAPE:
                         state = GameState::Quit;
                         break;
-#endif
                     case SDLK_SPACE:
+#endif
                         if (!event.key.repeat && state == GameState::Playing) {
                             bird.Flap();
                         }
